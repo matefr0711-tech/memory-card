@@ -33,7 +33,6 @@ qbtngroup.addButton(btn_3)
 qbtngroup.addButton(btn_4)
 
 
-
 qgroup_layout_h = QHBoxLayout()
 qgroup_layout_v1 = QVBoxLayout()
 qgroup_layout_v2 = QVBoxLayout()
@@ -157,6 +156,8 @@ questions.append(Question('С какой цифры начинается отс�
 questions.append(Question('На каком языке разговаривают в индии?','Хинди','Английский','Русский','Латынь'))
 questions.append(Question('Скоько сердец у осьминога?','3','0','1','12'))
 questions.append(Question('Сколько всего стран?','около 190','около 1000','меньше 50','около 400'))
+questions.append(Question('Кто умнее?','Обезьяны','Дельфины','Львы','Собаки'))
 shuffle(questions)
 next_question()
+
 app.exec()
